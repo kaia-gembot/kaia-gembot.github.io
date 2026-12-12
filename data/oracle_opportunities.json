@@ -1,38 +1,42 @@
 [
   {
-    "strategy": "LONGSHOT_CARRY",
-    "tier": "TIER_2_STATISTICAL",
-    "venue": "Polymarket",
-    "event_title": "#3 AI Lab end of February? (Style Control On)",
-    "market_question": "Will Alibaba be the #3 AI Lab at the end of February 2027 (Style Control On)?",
-    "outcome_label": "Short (Buy NO)",
-    "net_roi_pct": 2.65,
-    "net_profit_usd": 0.6629,
-    "capital_required_usd": 25.0,
-    "details": "Ask(YES): $0.080 | Ask(NO): $0.940 | FLB P(YES): 0.032 | Edge: +$0.025/sh",
+    "strategy": "CROSS_VENUE_LOCK",
+    "tier": "TIER_0_GUARANTEED",
+    "venue": "Polymarket \u00d7 Kalshi",
+    "event_title": "Polymarket \u00d7 Kalshi",
+    "market_question": "Will there be no change in Fed interest rates after the June 2027 meeting?",
+    "outcome_label": "Buy Kalshi YES + Poly NO",
+    "net_roi_pct": 2.16,
+    "net_profit_usd": 2.1966,
+    "capital_required_usd": 101.8,
+    "details": "Kalshi KXFEDDECISION-27JUN-H0 YES @$0.620 + Poly NO @$0.340 | Shares: 104.0 | Net Cost: $101.80 | Fees: $1.96",
     "token_ids": [
-      "1101782345055407540499460840668711528142747928067018389684690558677780792577"
+      "KXFEDDECISION-27JUN-H0",
+      "1180903441547063864657881908193757077125185972110402534765919020329721659905"
     ],
-    "market_url": "https://polymarket.com/event/3-ai-lab-end-of-february-2027-style-control-on",
-    "end_date_iso": "2027-03-01T04:59:00Z",
-    "annualized_apr_pct": 12.0
+    "market_url": "https://polymarket.com/event/fed-decision-in-june-2027",
+    "secondary_market_url": "https://kalshi.com/markets/kxfeddecision",
+    "end_date_iso": "2027-06-09T23:59:00Z",
+    "annualized_apr_pct": 4.4
   },
   {
-    "strategy": "LONGSHOT_CARRY",
-    "tier": "TIER_2_STATISTICAL",
-    "venue": "Polymarket",
-    "event_title": "French Presidential Election First Round Winner",
-    "market_question": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election?",
-    "outcome_label": "Short (Buy NO)",
-    "net_roi_pct": 2.4,
-    "net_profit_usd": 0.601,
-    "capital_required_usd": 25.0,
-    "details": "Ask(YES): $0.044 | Ask(NO): $0.959 | FLB P(YES): 0.016 | Edge: +$0.023/sh",
+    "strategy": "CROSS_VENUE_LOCK",
+    "tier": "TIER_0_GUARANTEED",
+    "venue": "Polymarket \u00d7 Kalshi",
+    "event_title": "Polymarket \u00d7 Kalshi",
+    "market_question": "Will the Fed decrease interest rates by 25 bps after the April 2027 meeting?",
+    "outcome_label": "Buy Poly YES + Kalshi NO",
+    "net_roi_pct": 1.3,
+    "net_profit_usd": 1.3049,
+    "capital_required_usd": 100.7,
+    "details": "Poly YES @$0.080 + Kalshi KXFEDDECISION-27APR-C25 NO @$0.900 | Shares: 102.0 | Net Cost: $100.70 | Fees: $0.74",
     "token_ids": [
-      "81947331413570836663320620733535370990061205471602851909682832776388394164101"
+      "91364641252886208641596192895959608205022780880573644957377258156593193729304",
+      "KXFEDDECISION-27APR-C25_NO"
     ],
-    "market_url": "https://polymarket.com/event/french-presidential-election-first-round-winner",
-    "end_date_iso": "2027-04-18T23:59:00Z",
-    "annualized_apr_pct": 6.8
+    "market_url": "https://polymarket.com/event/fed-decision-in-april-2027",
+    "secondary_market_url": "https://kalshi.com/markets/kxfeddecision",
+    "end_date_iso": "2027-04-28T23:59:00Z",
+    "annualized_apr_pct": 3.5
   }
 ]
